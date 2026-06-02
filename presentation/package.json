@@ -1,0 +1,15 @@
+{
+  "name": "presentation-screenshots",
+  "version": "1.0.0",
+  "description": "Capture screenshots of presentation slides",
+  "main": "capture_screenshots.js",
+  "type": "commonjs",
+  "scripts": {
+    "capture": "node capture_screenshots.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^20.9.0"
+  }
+}

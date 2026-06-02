@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salons Page</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div style="min-height: 100vh; padding-top: 10rem; padding-bottom: 6rem;">
+        <div class="container">
+            <!-- Header -->
+            <div style="margin-bottom: 4rem;">
+                <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">NOS SALONS</h1>
+                <p style="color: var(--text-muted); font-size: 1rem;">
+                    1 établissement d'exception.
+                </p>
+            </div>
+
+            <!-- Filters -->
+            <div style="padding: 1.5rem; background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); margin-bottom: 4rem; display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 250px;">
+                    <input type="text" placeholder="RECHERCHER..." style="width: 100%; padding: 0.75rem 1rem; font-size: 0.85rem;" />
+                </div>
+                <div style="min-width: 150px;">
+                    <select style="width: 100%; padding: 0.75rem 1rem; font-size: 0.85rem;">
+                        <option value="">TOUTES LES VILLES</option>
+                        <option value="Casablanca">CASABLANCA</option>
+                        <option value="Marrakech">MARRAKECH</option>
+                        <option value="Rabat">RABAT</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem;">
+                
+                <a href="#" style="text-decoration: none; color: inherit;">
+                    <div style="background: white; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; transition: var(--transition);">
+                        <div style="height: 220px; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800" alt="Salon Name" style="width: 100%; height: 100%; object-fit: cover;" />
+                        </div>
+                        <div style="padding: 1.5rem;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <h3 style="font-size: 1.1rem; font-weight: 800;">L'ATELIER</h3>
+                                <span style="font-size: 0.65rem; font-weight: 700; color: var(--primary); letter-spacing: 0.1em;">CASABLANCA</span>
+                            </div>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; height: 2.5rem; overflow: hidden; margin-bottom: 1rem;">
+                                Un espace luxueux dédié à la beauté.
+                            </p>
+                            <div style="padding-top: 1rem; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-size: 0.8rem; font-weight: 700;">VOIR DÉTAILS</span>
+                                <span style="font-size: 0.75rem; font-weight: 600; color: var(--text-muted);">MÉMOIRE DU SALON</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
